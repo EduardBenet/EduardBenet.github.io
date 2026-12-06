@@ -325,6 +325,10 @@ main {
     max-width: 55ch;
 }
 
+.section-confirm a {
+    color: black;
+}
+
 /* Section 0: offset content below fixed navbar; it sits at scrollTop 0 rather
    than being reached via scroll-margin-top, so it keeps the full viewport height */
 #section-0 {

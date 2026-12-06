@@ -158,7 +158,9 @@ function renderSections() {
                 el.querySelector('.section-whereword').textContent = sec.whereword;
                 el.querySelector('.section-where').textContent = sec.where;
                 el.querySelector('.section-notes').textContent = sec.notes;
-                el.querySelector('.section-confirm').textContent = sec.confirm;
+                const confirmA = el.querySelector('.section-confirm a');
+                confirmA.textContent = sec.confirm;
+                confirmA.href = 'confirm.html?lang=' + LANGUAGE;
                 el.querySelector('.section-title2').textContent = sec.title2;
                 el.querySelector('.section-text2').textContent = sec.text2;
                 el.querySelector('.section-map').textContent = sec.map;
