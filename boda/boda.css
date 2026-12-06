@@ -281,26 +281,30 @@ main {
 
 /* ── SHARED SECTION STYLES ── */
 .section-header {
-    font-family: 'Poppins SemiBold', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
     font-size: 3rem;
     text-align: center;
 }
 
 .section-title {
-    font-family: 'Poppins SemiBold', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
     font-size: 1.5rem;
     text-align: center;
 }
 
 .section-title2 {
-    font-family: 'Poppins SemiBold', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
     font-size: 1.5rem;
     text-align: center;
 }
 
 .section-text,
 .section-text2 {
-    font-family: 'Avenir Light', sans-serif;
+    font-family: 'Avenir Light', 'Avenir', 'Nunito Sans', sans-serif;
+    font-weight: 300;
     font-size: 1rem;
     line-height: 1.8em;
     max-width: 55ch;
@@ -436,21 +440,136 @@ main {
     display: block;
 }
 
-/* ── RESPONSIVE ── */
-@media (max-width: 700px) {
-    .section-2col {
-        grid-template-columns: 1fr;
+/* Desktop widths of individual text blocks (were inline styles) */
+.section-inner.inner-60 { width: 60%; }
+.section-inner.inner-55 { width: 55%; }
+.section-inner.inner-90 { width: 90%; }
+
+.spotify-code {
+    width: 60%;
+    height: auto;
+    margin-top: 1rem;
+}
+
+.hotel-intro {
+    text-align: center;
+    width: 50%;
+    margin: 0 auto;
+}
+
+/* ── RESPONSIVE (phones and narrow windows): one column, image on top ── */
+@media (max-width: 900px) {
+
+    /* Sections grow with their content instead of being clipped to the screen */
+    html {
+        scroll-snap-type: none;
     }
 
+    .section-2col,
+    .section-full,
+    #section-0 {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        overflow: visible;
+    }
+
+    .section-full {
+        padding: 2.5rem 1.25rem;
+    }
+
+    /* Images first, full width */
     .section-2col .section-img {
-        min-height: 220px;
+        order: -1;
+        height: 55vh;
+        min-height: 260px;
+        max-height: 520px;
     }
 
-    .section-2col.img-right .section-img {
-        order: 0;
+    /* Section 2: venue photo, text, map, directions */
+    #mgroc-img { order: -2; }
+    #section-2 .section-body { order: 0; }
+    #map-img { order: 1; height: auto; min-height: 0; max-height: 50vh; }
+    #section-2 .section-body:last-child { order: 2; }
+
+    /* Text uses (almost) the full width */
+    .section-2col .section-body {
+        padding: 2rem 1.25rem;
     }
 
-    .section-2col.img-right .section-body {
-        order: 0;
+    .section-inner,
+    .section-inner.inner-60,
+    .section-inner.inner-55,
+    .section-inner.inner-90 {
+        width: 100%;
+        gap: 1rem;
+    }
+
+    .section-header {
+        font-size: 2.2rem;
+    }
+
+    .section-text,
+    .section-text2 {
+        text-align: left;
+    }
+
+    .spotify-code {
+        width: 80%;
+    }
+
+    .section-spotify {
+        height: 420px;
+        padding: 0 1.25rem 2rem;
+    }
+
+    .hotel-intro {
+        width: 100%;
+    }
+
+    .hotel-boxes {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        margin-top: 1.5rem !important;
+    }
+
+    .hotel-box {
+        flex: none;
+        width: 100%;
+        max-width: 420px;
+    }
+
+    #section-5 .section-header {
+        font-size: 1.3rem;
+    }
+
+    .quote-wrap {
+        width: 100%;
+        padding: 0 2.5rem;
+    }
+
+    .quote-wrap::before,
+    .quote-wrap::after {
+        font-size: 4rem;
+    }
+
+    .quote-wrap::after {
+        bottom: -3rem;
+    }
+}
+
+/* Small phones: keep title + language buttons on one line */
+@media (max-width: 420px) {
+    .navbar {
+        padding: 0 0.5rem;
+    }
+
+    .navbar-title {
+        font-size: 1.3rem;
+    }
+
+    .nav-lang-btn {
+        padding: 0.1rem 0.2rem;
     }
 }
