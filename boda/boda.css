@@ -485,15 +485,15 @@ main {
     /* Images first, full width */
     .section-2col .section-img {
         order: -1;
-        height: 55vh;
-        min-height: 260px;
-        max-height: 520px;
+        /* natural proportions: full photo, no cropping (like the old site) */
+        height: auto;
+        min-height: 0;
     }
 
     /* Section 2: venue photo, text, map, directions */
     #mgroc-img { order: -2; }
     #section-2 .section-body { order: 0; }
-    #map-img { order: 1; height: auto; min-height: 0; max-height: 50vh; }
+    #map-img { order: 1; }
     #section-2 .section-body:last-child { order: 2; }
 
     /* Text block with ~10% side margins, like the original Wix site */
@@ -511,6 +511,10 @@ main {
 
     .section-header {
         font-size: 2.2rem;
+    }
+
+    #section-0 .section-title {
+        font-size: 1.125rem;
     }
 
     .spotify-code {
