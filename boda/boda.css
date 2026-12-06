@@ -501,6 +501,13 @@ main {
         padding: 3.5rem 10%;
     }
 
+    /* Sections that start with text (not a photo): less white space above the
+       title when jumping there from the menu */
+    #section-3 .section-body,
+    #section-4 {
+        padding-top: 1.5rem;
+    }
+
     .section-inner,
     .section-inner.inner-60,
     .section-inner.inner-55,
