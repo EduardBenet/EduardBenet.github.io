@@ -131,6 +131,10 @@ function setLanguage(lang) {
     ['CAT', 'ESP', 'ENG'].forEach(l => {
         document.getElementById('lang-' + l).classList.toggle('active', l === lang);
     });
+    // Keep ?lang= in the address bar in sync (no reload), so refresh/share keeps the language
+    const url = new URL(window.location.href);
+    url.searchParams.set('lang', lang);
+    history.replaceState(null, '', url);
     renderSections();
 }
 

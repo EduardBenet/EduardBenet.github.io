@@ -172,6 +172,10 @@
                 document.getElementById('lang-' + l).classList.toggle('active', l === lang);
             });
             document.getElementById('back-btn').href = 'boda.html?lang=' + lang;
+            // Keep ?lang= in the address bar in sync (no reload)
+            const url = new URL(window.location.href);
+            url.searchParams.set('lang', lang);
+            history.replaceState(null, '', url);
             render();
         }
 

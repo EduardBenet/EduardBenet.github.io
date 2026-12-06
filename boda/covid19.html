@@ -32,6 +32,10 @@
             ['CAT', 'ESP', 'ENG'].forEach(x => {
                 document.getElementById('lang-' + x).classList.toggle('active', x === l);
             });
+            // Keep ?lang= in the address bar in sync (no reload)
+            const url = new URL(window.location.href);
+            url.searchParams.set('lang', l);
+            history.replaceState(null, '', url);
             render();
         }
 
