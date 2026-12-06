@@ -84,12 +84,17 @@ body {
     text-align: center;
     font-size: clamp(1.75rem, 9vw, 2.875rem);
     font-family: Mulish, serif;
-    line-height: 1.4;
+    line-height: 1.1;
     letter-spacing: 0.05em;
+}
+
+.title span {
+    display: block;
 }
 
 .title .ampersand {
     font-size: 0.52em;
+    line-height: 1;
 }
 
 .explanation {
