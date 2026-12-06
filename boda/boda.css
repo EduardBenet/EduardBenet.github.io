@@ -475,7 +475,7 @@ main {
     }
 
     .section-full {
-        padding: 2.5rem 1.25rem;
+        padding: 3.5rem 10%;
     }
 
     /* Images first, full width */
@@ -492,9 +492,9 @@ main {
     #map-img { order: 1; height: auto; min-height: 0; max-height: 50vh; }
     #section-2 .section-body:last-child { order: 2; }
 
-    /* Text uses (almost) the full width */
+    /* Text block with ~10% side margins, like the original Wix site */
     .section-2col .section-body {
-        padding: 2rem 1.25rem;
+        padding: 3.5rem 10%;
     }
 
     .section-inner,
@@ -502,16 +502,11 @@ main {
     .section-inner.inner-55,
     .section-inner.inner-90 {
         width: 100%;
-        gap: 1rem;
+        gap: 2rem;
     }
 
     .section-header {
         font-size: 2.2rem;
-    }
-
-    .section-text,
-    .section-text2 {
-        text-align: left;
     }
 
     .spotify-code {
