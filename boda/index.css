@@ -150,10 +150,16 @@ body {
         overflow: visible;
     }
 
+    /* Edge to edge on phones, like the old site */
+    body {
+        padding: 0;
+    }
+
     .rectangle {
         grid-template-columns: 1fr;
-        grid-template-rows: auto auto;
-        min-height: 0;
+        grid-template-rows: auto 1fr;
+        min-height: 100vh;
+        min-height: 100dvh;
     }
 
     .right-panel {
