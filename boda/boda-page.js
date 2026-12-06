@@ -7,15 +7,15 @@ const content = {
             {
                 header: 'Els nuvis',
                 title: 'La nostra història d\'aventures',
-                text: 'Ens vam conéixer fa 13 anys a la residència Penyafort-Montserrat. L\'any anterior, l\'Edu i un amic havien amagat una espardenya al sostre d\'una habitació de les noies per tenir una raó per poder presentar-se sense invitació. La resta és història; dos anys junts a Barcelona, cinc separats Denver - Barcelona, i finalment junts a Cambridge.'
+                text: 'Ens vam conèixer fa 13 anys a la residència Penyafort-Montserrat. L\'any anterior, l\'Edu i un amic havien amagat una espardenya al sostre d\'una habitació de les noies per tenir una raó per poder presentar-se sense invitació. La resta és història; dos anys junts a Barcelona, cinc separats Denver - Barcelona, i finalment junts a Cambridge.'
             },
             {
                 title: 'La Cerimònia',
-                when: 'A les 12:30 de la tarda el 31 de Juliol de 2021. Afegir al calendari.',
+                when: 'A les 12:30 del migdia, el 31 de juliol de 2021.',
                 whenword: 'QUAN:',
                 where: 'A la catedral de Tarragona',
                 whereword: 'ON:',
-                how: 'Com arribar - On apparcar/recollida bus',
+                how: 'Com arribar - On aparcar/recollida bus',
                 notes: 'Després de la cerimònia hi haurà servei d\'autobús per arribar i tornar del Mas Groc'
             },
             {
@@ -25,20 +25,25 @@ const content = {
                 notes: 'Començarem aproximadament cap a les 14.30h. Veniu amb gana i moltes ganes de ballar!',
                 confirm: "Confirma l\'assistència",
                 title2: 'Com Arribar-hi',
-                text2: 'Aquí teniu el mapa de google maps, aneu en compte perquè el pin no està exactament on toca. El Mas és una mica més endavant. La entrada és a la dreta arribant de Tarragona i és una mica dolenta. Aneu a poc a poc i pareu compte.',
+                text2: 'Aquí teniu el mapa de Google Maps, aneu en compte perquè el pin no està exactament on toca. El Mas és una mica més endavant. L\'entrada és a la dreta arribant de Tarragona i és una mica dolenta. Aneu a poc a poc i pareu compte.',
                 map: 'Descarrega\'t el plànol oficial'
             },
             {
                 title: 'Ajuda\'ns a triar la música',
-                text: 'Afegir-te a la llista és molt senzill. Pots obrir-la directament a Spotify. Sinó, obre l\'aplicació en un altre dispositiu, i des de la barra del buscador fes una foto al codi inferior.'
+                text: 'Afegir-te a la llista és molt senzill. Pots obrir-la directament a Spotify. Si no, obre l\'aplicació en un altre dispositiu, i des de la barra del buscador fes una foto al codi inferior.'
             },
             {
                 title: 'Allotjament',
-                text: 'Aquests són els hotels que us recomanem per proximitat i preu.  Hem reservat alguna habitació perquè no pugin els preus. Avisa´ns abans de fer la reserva.'
+                text: 'Aquests són els hotels que us recomanem per proximitat i preu. Hem reservat alguna habitació perquè no pugin els preus. Avisa\'ns abans de fer la reserva.',
+                hotels: [
+                    ['Hotel a prop de la plaça Imperial Tàrraco', 'Preu aproximat: 77 € per habitació doble'],
+                    ['Hotel a la Part Alta de Tarragona', 'Preu aproximat: 69 € per habitació doble']
+                ],
+                link: 'Enllaç'
             },
             {
-                header: 'Sense cap dubte, la vostra companyia en el nostre dia més especial és el millor regal. No obstant, si voleu contribuir d\'una altra forma podeu fer-ho aqui',
-                title: '(Quan el COVID ens deixi, els hi farem una visita)'
+                header: 'Sense cap dubte, la vostra companyia en el nostre dia més especial és el millor regal. No obstant, si voleu contribuir d\'una altra forma podeu fer-ho aquí',
+                title: '(Quan el COVID ens deixi, els farem una visita)'
             }
         ]
     },
@@ -52,30 +57,35 @@ const content = {
             },
             {
                 title: 'La Ceremonia',
-                when: 'A las 12:30 de la mañana el 31 de Julio de 2021. Añadir al calendario',
+                when: 'A las 12:30 del mediodía, el 31 de julio de 2021.',
                 whenword: 'CUANDO:',
                 where: 'En la catedral de Tarragona',
                 whereword: 'DONDE:',
-                how: 'Como llegar - Donde aparcar/recogida autobús',
+                how: 'Cómo llegar - Dónde aparcar/recogida autobús',
                 notes: 'Después de la ceremonia habrá servicio de autobús para ir y volver de Mas Groc'
             },
             {
                 title: 'El Banquete',
                 where: 'En Mas Groc, Riudoms',
                 whereword: 'DONDE:',
-                notes: 'Empezaremos aproximadamente hacia las 14:30h. Venid con hambre y con muchas ganas de bailar!!',
+                notes: 'Empezaremos aproximadamente hacia las 14:30h. ¡Venid con hambre y con muchas ganas de bailar!',
                 confirm: "Confirma la asistencia",
-                title2: 'Com Llegar',
-                text2: 'Aquí tenéis el mapa de google maps, id con cuidado porque el pin no está exactamente donde toca. La Masía se encuentra un poco más adelante. La entrada está a la derecha llegando desde Tarragona y es un poco mala. Id poco a poco y con atención.',
+                title2: 'Cómo llegar',
+                text2: 'Aquí tenéis el mapa de Google Maps, id con cuidado porque el pin no está exactamente donde toca. La Masía se encuentra un poco más adelante. La entrada está a la derecha llegando desde Tarragona y es un poco mala. Id poco a poco y con atención.',
                 map: 'Descárgate el plano oficial'
             },
             {
                 title: 'Ayúdanos a escoger la música',
-                text: 'Añadirte a la lista es muy sencillo. Puedes abrirla directamente en Spotify. Sino, abre la aplicación en otro dispositivo, y desde la barra del buscador haz una foto al código inferior.'
+                text: 'Añadirte a la lista es muy sencillo. Puedes abrirla directamente en Spotify. Si no, abre la aplicación en otro dispositivo, y desde la barra del buscador haz una foto al código inferior.'
             },
             {
                 title: 'Alojamiento',
-                text: 'Estos son los hoteles que os recomendamos. Hemos reservado algunas habitaciones para mantener el precio. Avísanos antes de hacer la reserva.'
+                text: 'Estos son los hoteles que os recomendamos. Hemos reservado algunas habitaciones para mantener el precio. Avísanos antes de hacer la reserva.',
+                hotels: [
+                    ['Hotel cerca de la plaza Imperial Tàrraco', 'Precio aproximado: 77 € por habitación doble'],
+                    ['Hotel en la Part Alta de Tarragona', 'Precio aproximado: 69 € por habitación doble']
+                ],
+                link: 'Enlace'
             },
             {
                 header: 'Sin lugar a dudas, vuestra compañía en nuestro día más especial es el mejor regalo. No obstante, si queréis contribuir de otra forma podéis hacerlo aquí',
@@ -93,11 +103,11 @@ const content = {
             },
             {
                 title: 'The Ceremony',
-                when: 'Saturday 31st of July 2021 at 12 pm. Add to the calendar.',
+                when: 'Saturday 31st of July 2021 at 12:30 pm.',
                 whenword: 'WHEN:',
                 where: 'At the cathedral of Tarragona.',
                 whereword: 'WHERE:',
-                how: 'Get directions  - Where to park/bus meeting point',
+                how: 'Get directions - Where to park/bus meeting point',
                 notes: 'After the ceremony there will be a bus service to get to and return from Mas Groc'
             },
             {
@@ -107,19 +117,24 @@ const content = {
                 notes: 'We will start around 14:30h. Come hungry and with your dance moves ready!',
                 confirm: "RSVP",
                 title2: 'Directions',
-                text2: 'Here you have the location in google maps. Please be careful because the pin is not exactly right. The house is a bit further down the road. The entrance is on the right arriving from Tarragona and is not very good. Please go slowly and be careful.',
+                text2: 'Here you have the location in Google Maps. Please be careful because the pin is not exactly right. The house is a bit further down the road. The entrance is on the right arriving from Tarragona and is not very good. Please go slowly and be careful.',
                 map: 'Download the official directions!'
             },
             {
                 title: 'Help us with the music',
-                text: 'Adding yourself to the list is very esay. You can open it directly in Spotify using the top-right icon. Otherwise, open the app in a different device and, from the search bar, take a picture of the code below.'
+                text: 'Adding yourself to the list is very easy. You can open it directly in Spotify using the top-right icon. Otherwise, open the app on a different device and, from the search bar, take a picture of the code below.'
             },
             {
-                title: 'Accomodation',
-                text: 'These are a couple hotels we can recommend.  We made some reservations to keep the price the same. Get in touch before booking them yourself.'
+                title: 'Accommodation',
+                text: 'These are a couple of hotels we can recommend. We made some reservations to keep the price the same. Get in touch before booking them yourself.',
+                hotels: [
+                    ['Hotel near Plaça Imperial Tàrraco', 'Approximate price: €77 per double room'],
+                    ['Hotel in the Part Alta (old town) of Tarragona', 'Approximate price: €69 per double room']
+                ],
+                link: 'Link'
             },
             {
-                header: 'Without any doubt, your company in our most special day is the best gift. Yet, if you wanted to contribute in a different way, you can do it here',
+                header: 'Without any doubt, your company on our most special day is the best gift. Yet, if you would like to contribute in a different way, you can do it here',
                 title: '(When COVID allows us, we will pay them a visit)'
             }
         ]
@@ -174,6 +189,12 @@ function renderSections() {
                 break;
             case 4:
                 el.querySelector('.section-text').textContent = sec.text;
+                el.querySelectorAll('.hotel-box').forEach((box, h) => {
+                    const ps = box.querySelectorAll('p');
+                    ps[0].textContent = sec.hotels[h][0];
+                    ps[1].textContent = sec.hotels[h][1];
+                    box.querySelector('a').textContent = sec.link;
+                });
                 break;
             case 5:
                 el.querySelector('.section-header').textContent = sec.header;

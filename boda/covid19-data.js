@@ -1,20 +1,20 @@
 const covidData = {
     CAT: {
         title: 'Al Loro!',
-        subtitle: 'Degut a la situació actual hem hagut de fer alguns canvis:',
+        subtitle: 'A causa de la situació actual hem hagut de fer alguns canvis:',
         items: [
             { text: 'La cerimònia serà a les 12:30 a la Catedral de Tarragona.' },
             { text: 'La recepció començarà cap a les 14:30 al Mas Groc.' },
             { text: 'Els autobusos tornaran ara a les 21:30 i 23:30.' },
             {
                 label: 'PROTOCOL COVID:',
-                text: 'A part de la Catedral, la resta del casament serà a l\'aire lliure. Tot i així, us demanarem que us feu un test de COVID el dia anterior o el mateix dia i que ens envieu una foto amb els resultats. La prova la posem nosaltres, no us preocupeu.\nSi teniu qualsevol dubte o símptoma, per favor feu servir el bon criteri. Us enviarem un tupper amb dinar si cal.'
+                text: 'A part de la Catedral, la resta del casament serà a l\'aire lliure. Tot i així, us demanarem que us feu un test de COVID el dia anterior o el mateix dia i que ens envieu una foto amb els resultats. La prova la posem nosaltres, no us preocupeu.\nSi teniu qualsevol dubte o símptoma, si us plau, feu servir el bon criteri. Us enviarem un tupper amb dinar si cal.'
             }
         ],
-        finale: 'PER CAP MOTIU SERÀ EL CASAMENT AVORRIT, JUGAREM A BINGO I ALGUN PODRIA FINS I TOT RESOLDRE UNA INTEGRAL, QUI SAP...'
+        finale: 'EN CAP CAS EL CASAMENT SERÀ AVORRIT: JUGAREM AL BINGO I ALGÚ PODRIA FINS I TOT RESOLDRE UNA INTEGRAL, QUI SAP...'
     },
     ESP: {
-        title: 'Al Loro!',
+        title: '¡Al loro!',
         subtitle: 'Debido a la situación actual hemos tenido que hacer algunos cambios:',
         items: [
             { text: 'La ceremonia será a las 12:30 en la Catedral de Tarragona.' },
